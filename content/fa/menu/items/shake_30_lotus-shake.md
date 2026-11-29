@@ -2,7 +2,7 @@
 name_fa: "شیک لوتوس"
 name_en: "Lotus Shake"
 weight: 30
-price: 590
+price: 450
 type: item
 category_id: shake
 vegan: false
