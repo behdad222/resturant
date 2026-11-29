@@ -2,7 +2,7 @@
 name_fa: "آمریکانو"
 name_en: "Americano"
 weight: 15
-price: 270
+price: 320
 type: item
 category_id: coffee
 vegan: false
