@@ -5,7 +5,7 @@ weight: 11
 price: 4150
 type: item
 category_id: iranian-food
-ingredients_fa: [1 سیخ لقمه 180 گرم, 1 سیخ جوجه 200 گرم, 1 سیخ چنجه 180 گرم]
+ingredients_fa: [1 سیخ چنجه 180 گرم, 1 سیخ لقمه 180 گرم, 1 سیخ جوجه 200 گرم]
 ingredients_en: [1 Skewer Chenjeh, 1 Skewer Loghmeh, 1 Skewer Joojeh]
 vegan: false
 over: false
