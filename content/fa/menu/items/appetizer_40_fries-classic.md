@@ -8,5 +8,5 @@ category_id: appetizer
 ingredients_fa: [سیب‌زمینی, سس سالسا]
 ingredients_en: [French Fries, Salsa Sauce]
 vegan: true
-over: false
+over: true
 ---
