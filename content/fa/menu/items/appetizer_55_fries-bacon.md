@@ -8,5 +8,5 @@ category_id: appetizer
 ingredients_fa: [سیب‌زمینی, بیکن, دیپ چدار, سس سالسا]
 ingredients_en: [French Fries, Bacon, Cheddar Dip, Salsa Sauce]
 vegan: false
-over: true
+over: false
 ---
