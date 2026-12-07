@@ -2,7 +2,7 @@
 name_fa: "پیتزا چیکن پستو"
 name_en: "Chicken Pesto Pizza"
 weight: 35
-price: 1450
+price: 1740
 type: item
 category_id: pizza
 ingredients_fa: [فیله مرغ مزه‌دار شده, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس پستو]

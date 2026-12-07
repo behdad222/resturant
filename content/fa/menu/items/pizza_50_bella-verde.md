@@ -2,7 +2,7 @@
 name_fa: "پیتزا بلا ورده"
 name_en: "Bella Verde Pizza"
 weight: 50
-price: 1180
+price: 1400
 type: item
 category_id: pizza
 ingredients_fa: []

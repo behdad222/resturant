@@ -2,7 +2,7 @@
 name_fa: "پیتزا چیکن بیف"
 name_en: "Chicken & Beef Pizza"
 weight: 20
-price: 1600
+price: 1920
 type: item
 category_id: pizza
 ingredients_fa: [رشته‌های ماهیچه گوساله, فیله مرغ مزه‌دار شده, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]

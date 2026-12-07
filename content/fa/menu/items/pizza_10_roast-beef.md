@@ -2,7 +2,7 @@
 name_fa: "پیتزا رست بیف"
 name_en: "Roast Beef Pizza"
 weight: 10
-price: 1700
+price: 2040
 type: item
 category_id: pizza
 ingredients_fa: [رشته‌های ماهیچه گوساله, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
