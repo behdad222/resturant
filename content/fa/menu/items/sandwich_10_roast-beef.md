@@ -2,7 +2,7 @@
 name_fa: "ساندویچ رست بیف"
 name_en: "Roast Beef Sandwich"
 weight: 10
-price: 1300
+price: 1560
 type: item
 category_id: sandwich
 ingredients_fa: []
