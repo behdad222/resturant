@@ -2,7 +2,7 @@
 name_fa: "سیب‌زمینی با سس آلفردو"
 name_en: "Fries with Alfredo Sauce"
 weight: 50
-price: 600
+price: 720
 type: item
 category_id: appetizer
 ingredients_fa: [سیب‌زمینی, سس آلفردو, سس سالسا]

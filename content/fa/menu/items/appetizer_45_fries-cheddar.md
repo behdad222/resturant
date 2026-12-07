@@ -2,7 +2,7 @@
 name_fa: "سیب‌زمینی با دیپ چدار"
 name_en: "Fries with Cheddar Dip"
 weight: 45
-price: 530
+price: 630
 type: item
 category_id: appetizer
 ingredients_fa: [سیب‌زمینی, دیپ چدار, سس سالسا]

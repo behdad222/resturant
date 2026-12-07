@@ -2,7 +2,7 @@
 name_fa: "ماست موسیر"
 name_en: "Shallot Yogurt"
 weight: 70
-price: 200
+price: 240
 type: item
 category_id: appetizer
 ingredients_fa: []

@@ -2,7 +2,7 @@
 name_fa: "زیتون پرورده"
 name_en: "Persian Marinated Olives"
 weight: 85
-price: 500
+price: 600
 type: item
 category_id: appetizer
 ingredients_fa: []

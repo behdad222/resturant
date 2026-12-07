@@ -2,7 +2,7 @@
 name_fa: "ترشی انبه"
 name_en: "Spicy Mango Pickle"
 weight: 90
-price: 700
+price: 840
 type: item
 category_id: appetizer
 ingredients_fa: []

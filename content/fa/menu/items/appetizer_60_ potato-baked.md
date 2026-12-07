@@ -2,7 +2,7 @@
 name_fa: "سیب‌زمینی تنوری"
 name_en: "Loaded Baked Potato"
 weight: 60
-price: 530
+price: 630
 type: item
 category_id: appetizer
 ingredients_fa: [سیب‌زمینی تنوری, سس مخصوص]

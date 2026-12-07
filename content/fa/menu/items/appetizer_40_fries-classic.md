@@ -2,7 +2,7 @@
 name_fa: "سیب‌زمینی کلاسیک"
 name_en: "Classic French Fries"
 weight: 40
-price: 430
+price: 510
 type: item
 category_id: appetizer
 ingredients_fa: [سیب‌زمینی, سس سالسا]

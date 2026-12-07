@@ -2,7 +2,7 @@
 name_fa: "حمص به لحم"
 name_en: "Hummus with Spiced Meat"
 weight: 30
-price: 1300
+price: 1560
 type: item
 category_id: appetizer
 ingredients_fa: [ماهیچه گوساله, نخود, ارده, روغن زیتون]

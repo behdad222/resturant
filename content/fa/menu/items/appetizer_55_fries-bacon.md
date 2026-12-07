@@ -2,7 +2,7 @@
 name_fa: "سیب‌زمینی با بیکن"
 name_en: "Fries with Bacon"
 weight: 55
-price: 780
+price: 930
 type: item
 category_id: appetizer
 ingredients_fa: [سیب‌زمینی, بیکن, دیپ چدار, سس سالسا]

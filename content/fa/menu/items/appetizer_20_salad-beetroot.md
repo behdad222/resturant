@@ -2,7 +2,7 @@
 name_fa: "سالاد لبو"
 name_en: "Beetroot Salad"
 weight: 20
-price: 800
+price: 960
 type: item
 category_id: appetizer
 ingredients_fa: [لبو, پنیر فتا, میکرو گرین, سیاه‌دانه, سس مخصوص]
