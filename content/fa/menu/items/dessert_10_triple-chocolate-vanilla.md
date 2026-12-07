@@ -2,7 +2,7 @@
 name_fa: "کوکی تریپل چاکلت وانیلی"
 name_en: "Vanilla Triple Chocolate Cookie"
 weight: 10
-price: 295
+price: 350
 type: item
 category_id: dessert
 ingredients_fa: [شکلات تلخ, شکلات شیری, شکلات سفید]

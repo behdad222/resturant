@@ -2,7 +2,7 @@
 name_fa: "کوکی چاکلت چانک"
 name_en: "Chocolate Chunk Cookie"
 weight: 5
-price: 295
+price: 350
 type: item
 category_id: dessert
 ingredients_fa: [تکه‌های شکلات واقعی, گردو]

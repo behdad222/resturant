@@ -2,7 +2,7 @@
 name_fa: "کوکی کرم‌پنیری ساده"
 name_en: "Classic Cream Cheese Cookie"
 weight: 30
-price: 340
+price: 400
 type: item
 category_id: dessert
 ingredients_fa: [کرم‌پنیر, آجیل کاراملی]

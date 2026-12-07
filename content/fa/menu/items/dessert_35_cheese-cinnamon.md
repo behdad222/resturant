@@ -2,7 +2,7 @@
 name_fa: "کوکی کرم‌پنیری دارچینی"
 name_en: "Cinnamon Cream Cheese Cookie"
 weight: 35
-price: 340
+price: 400
 type: item
 category_id: dessert
 ingredients_fa: [کرم‌پنیر, آجیل کاراملی]
