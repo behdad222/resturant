@@ -2,7 +2,7 @@
 name_fa: "فتوچینی بیف آلفردو"
 name_en: "Fresh Beef Fettuccine Alfredo"
 weight: 10
-price: 1300
+price: 1560
 type: item
 category_id: pasta
 ingredients_fa: [راسته گوساله, فتوچینی, قارچ بلانچ شده, خامه, سس مخصوص]

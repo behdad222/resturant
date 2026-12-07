@@ -2,7 +2,7 @@
 name_fa: "فتوچینی چیکن آلفردو"
 name_en: "Fresh Chicken Fettuccine Alfredo"
 weight: 15
-price: 950
+price: 1150
 type: item
 category_id: pasta
 ingredients_fa: [فیله مرغ, فتوچینی, قارچ بلانچ شده, خامه, سس مخصوص]
