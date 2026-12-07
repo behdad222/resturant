@@ -8,5 +8,5 @@ category_id: iranian-food
 ingredients_fa: [۱ سیخ چنجه ۱۸۰ گرمی, ۱ سیخ لقمه ۱۸۰ گرمی, ۱ سیخ جوجه ۲۰۰ گرمی]
 ingredients_en: [1 Skewer Chenjeh, 1 Skewer Loghmeh, 1 Skewer Joojeh]
 vegan: false
-over: true
+over: false
 ---
