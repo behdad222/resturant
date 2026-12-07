@@ -26,36 +26,32 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      # 2. Setup Node.js
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      # 3. Install Dart Sass
+      # 2. Install Dart Sass (official standalone binary with embedded protocol support)
       - name: Install Dart Sass
+        env:
+          DART_SASS_VERSION: 1.108.2
         run: |
-          npm install -g sass
-          SASS_PATH="$(command -v sass)"
-          ln -sf "$SASS_PATH" "$(dirname "$SASS_PATH")/dart-sass"
+          curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" -o "${RUNNER_TEMP}/dart-sass.tar.gz"
+          mkdir -p "${HOME}/.local"
+          tar -xzf "${RUNNER_TEMP}/dart-sass.tar.gz" -C "${HOME}/.local"
+          echo "${HOME}/.local/dart-sass" >> "${GITHUB_PATH}"
+          "${HOME}/.local/dart-sass/sass" --version
+          "${HOME}/.local/dart-sass/sass" --embedded --version
 
-          sass --version
-          dart-sass --version
-
-      # 4. Setup Hugo Extended
+      # 3. Setup Hugo Extended
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: '0.171.1'
           extended: true
 
-      # 5. Build Hugo Site
+      # 4. Build Hugo Site
       - name: Build Hugo Site
         run: |
-          hugo version
-          hugo --minify
+          hugo env
+          hugo --gc --minify
 
-      # 6. Deploy to Server
+      # 5. Deploy to Server
       - name: Deploy to Server via SSH & Rsync
         uses: easingthemes/ssh-deploy@v5.1.0
         with:
