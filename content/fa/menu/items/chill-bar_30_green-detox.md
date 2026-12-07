@@ -2,7 +2,7 @@
 name_fa: "گرین دیتاکس"
 name_en: "Green Detox"
 weight: 30
-price: 430
+price: 510
 type: item
 category_id: chill-bar
 ingredients_fa: [اسفناج, دانه چیا, نارگیل, عسل]
