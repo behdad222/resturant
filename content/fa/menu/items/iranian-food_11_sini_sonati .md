@@ -2,7 +2,7 @@
 name_fa: "سینی سنتی"
 name_en: "Traditional Tray Kebab"
 weight: 11
-price: 4150
+price: 4980
 type: item
 category_id: iranian-food
 ingredients_fa: [۱ سیخ چنجه ۱۸۰ گرمی, ۱ سیخ لقمه ۱۸۰ گرمی, ۱ سیخ جوجه ۲۰۰ گرمی]

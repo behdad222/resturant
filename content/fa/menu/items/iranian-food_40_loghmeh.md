@@ -2,7 +2,7 @@
 name_fa: "کباب لقمه"
 name_en: "Loghmeh Kebab"
 weight: 40
-price: 1380
+price: 1650
 type: item
 category_id: iranian-food
 ingredients_fa: [۲۵۰ گرم گوشت مخلوط گوسفندی و گوساله]

@@ -2,7 +2,7 @@
 name_fa: "کباب وزیری"
 name_en: "Vaziri Kebab"
 weight: 20
-price: 2000
+price: 2400
 type: item
 category_id: iranian-food
 ingredients_fa: [۱ سیخ لقمه, ۱ سیخ جوجه]
