@@ -115,16 +115,16 @@ showFooterLinks = false
 [languages]
   [languages.fa]
     weight = 10
-    languageName = "فارسی"
+    label = "فارسی"
     contentDir = "content/fa"
 
 #  [languages.en]
 #    weight = 20
-#    languageName = "English"
+#    label = "English"
 #    contentDir = "content/en"
 
 #  [languages.ar]
 #    title = "رستوران هیران عربی"
 #    weight = 30
 #    contentDir = "content/ar"
-#    languageName = "عربی"
+#    label = "عربی"
