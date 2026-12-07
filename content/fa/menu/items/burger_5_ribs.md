@@ -2,7 +2,7 @@
 name_fa: "دنده برگر"
 name_en: "Ribs Burger"
 weight: 5
-price: 1600
+price: 1920
 type: item
 category_id: burger
 ingredients_fa: []

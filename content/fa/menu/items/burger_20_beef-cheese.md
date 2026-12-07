@@ -2,7 +2,7 @@
 name_fa: "بیف چیز برگر"
 name_en: "Beef Cheeseburger"
 weight: 20
-price: 1300
+price: 1560
 type: item
 category_id: burger
 ingredients_fa: []

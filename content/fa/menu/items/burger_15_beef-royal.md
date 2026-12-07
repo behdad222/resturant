@@ -2,7 +2,7 @@
 name_fa: "بیف رویال برگر"
 name_en: "Beef Royal Burger"
 weight: 15
-price: 1350
+price: 1620
 type: item
 category_id: burger
 ingredients_fa: []

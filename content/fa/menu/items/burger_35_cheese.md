@@ -2,7 +2,7 @@
 name_fa: "چیز برگر"
 name_en: "Cheeseburger"
 weight: 35
-price: 1200
+price: 1440
 type: item
 category_id: burger
 ingredients_fa: []

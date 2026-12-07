@@ -2,7 +2,7 @@
 name_fa: "رویال برگر"
 name_en: "Royal Burger"
 weight: 30
-price: 1250
+price: 1500
 type: item
 category_id: burger
 ingredients_fa: []
