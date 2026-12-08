@@ -2,7 +2,7 @@
 name_fa: "لاو"
 name_en: "Love"
 weight: 7
-price: 1550
+price: 1700
 type: item
 category_id: boiling
 vegan: false

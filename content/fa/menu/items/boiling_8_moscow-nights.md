@@ -2,7 +2,7 @@
 name_fa: "شب‌های مسکو"
 name_en: "Moscow Nights"
 weight: 8
-price: 1550
+price: 1700
 type: item
 category_id: boiling
 vegan: false

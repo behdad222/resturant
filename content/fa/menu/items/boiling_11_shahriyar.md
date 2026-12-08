@@ -2,7 +2,7 @@
 name_fa: "شهریار"
 name_en: "Shahriyar"
 weight: 11
-price: 1550
+price: 1700
 type: item
 category_id: boiling
 vegan: false

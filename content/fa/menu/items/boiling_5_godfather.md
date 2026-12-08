@@ -2,7 +2,7 @@
 name_fa: "گادفادر"
 name_en: "Godfather"
 weight: 5
-price: 1750
+price: 1920
 type: item
 category_id: boiling
 vegan: false

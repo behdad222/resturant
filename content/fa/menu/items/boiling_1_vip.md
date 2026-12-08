@@ -2,7 +2,7 @@
 name_fa: "VIP"
 name_en: "VIP"
 weight: 1
-price: 2550
+price: 2800
 type: item
 category_id: boiling
 vegan: false

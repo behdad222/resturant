@@ -2,7 +2,7 @@
 name_fa: "بلوبری"
 name_en: "Blueberry"
 weight: 23
-price: 850
+price: 950
 type: item
 category_id: boiling
 vegan: false

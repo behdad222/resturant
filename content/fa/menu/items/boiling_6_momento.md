@@ -2,7 +2,7 @@
 name_fa: "مومنتو"
 name_en: "Momento"
 weight: 6
-price: 1750
+price: 1920
 type: item
 category_id: boiling
 vegan: false

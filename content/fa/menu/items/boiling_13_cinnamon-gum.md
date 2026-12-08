@@ -2,7 +2,7 @@
 name_fa: "آدامس دارچین"
 name_en: "Cinnamon Gum"
 weight: 13
-price: 1250
+price: 1370
 type: item
 category_id: boiling
 vegan: false

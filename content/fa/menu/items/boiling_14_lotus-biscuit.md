@@ -2,7 +2,7 @@
 name_fa: "بیسکویت لوتوس"
 name_en: "Lotus Biscuit"
 weight: 14
-price: 1250
+price: 1370
 type: item
 category_id: boiling
 vegan: false

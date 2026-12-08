@@ -2,7 +2,7 @@
 name_fa: "سه سیب"
 name_en: "Triple Apple"
 weight: 15
-price: 1250
+price: 1370
 type: item
 category_id: boiling
 vegan: false

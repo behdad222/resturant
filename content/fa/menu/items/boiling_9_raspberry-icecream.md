@@ -2,7 +2,7 @@
 name_fa: "تمشک بستنی"
 name_en: "Raspberry Ice Cream"
 weight: 9
-price: 1550
+price: 1700
 type: item
 category_id: boiling
 vegan: false

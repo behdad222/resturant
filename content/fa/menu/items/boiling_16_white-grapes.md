@@ -2,7 +2,7 @@
 name_fa: "انگور سفید"
 name_en: "White Grapes"
 weight: 16
-price: 1250
+price: 1370
 type: item
 category_id: boiling
 vegan: false

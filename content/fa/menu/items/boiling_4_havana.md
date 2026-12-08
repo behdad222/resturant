@@ -2,7 +2,7 @@
 name_fa: "هاوانا"
 name_en: "Havana"
 weight: 4
-price: 1750
+price: 1920
 type: item
 category_id: boiling
 vegan: false

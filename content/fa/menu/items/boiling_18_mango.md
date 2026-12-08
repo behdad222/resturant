@@ -2,7 +2,7 @@
 name_fa: "انبه"
 name_en: "Mango"
 weight: 18
-price: 950
+price: 1100
 type: item
 category_id: boiling
 vegan: false

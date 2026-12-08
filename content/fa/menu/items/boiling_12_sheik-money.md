@@ -2,7 +2,7 @@
 name_fa: "شیخ مانی"
 name_en: "Sheikh Money"
 weight: 12
-price: 1550
+price: 1700
 type: item
 category_id: boiling
 vegan: false

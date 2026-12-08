@@ -2,7 +2,7 @@
 name_fa: "دژاوو"
 name_en: "Deja Vu"
 weight: 2
-price: 1750
+price: 1920
 type: item
 category_id: boiling
 vegan: false

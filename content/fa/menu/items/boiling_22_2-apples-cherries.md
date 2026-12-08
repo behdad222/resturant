@@ -2,7 +2,7 @@
 name_fa: "دو سیب آلبالو"
 name_en: "Double Apple Sour Cherry"
 weight: 22
-price: 850
+price: 950
 type: item
 category_id: boiling
 vegan: false

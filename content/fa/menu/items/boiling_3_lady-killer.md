@@ -2,7 +2,7 @@
 name_fa: "لیدی کیلر"
 name_en: "Lady Killer"
 weight: 3
-price: 1750
+price: 1920
 type: item
 category_id: boiling
 vegan: false
