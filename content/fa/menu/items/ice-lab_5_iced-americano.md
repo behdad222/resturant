@@ -5,5 +5,6 @@ weight: 5
 price: 320
 type: item
 category_id: ice-lab
+image: items/ice-lab_iced-americano.webp
 vegan: false
 ---

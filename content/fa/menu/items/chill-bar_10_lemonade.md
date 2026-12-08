@@ -5,5 +5,4 @@ weight: 10
 price: 310
 type: item
 category_id: chill-bar
-vegan: true
 ---

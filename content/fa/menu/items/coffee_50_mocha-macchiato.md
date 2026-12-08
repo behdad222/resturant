@@ -5,5 +5,6 @@ weight: 50
 price: 420
 type: item
 category_id: coffee
+image: items/coffee_mocha-macchiato.webp
 vegan: false
 ---
