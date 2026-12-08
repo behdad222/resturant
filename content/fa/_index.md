@@ -11,7 +11,7 @@ header_use_video: false
 header_logo: "images/logo.png"
 #
 # Headers are safeHTML, you can use HTML tags such as b,i,u,br
-header_headline: "هیران"
+header_headline: "خانه هیران"
 header_subheadline: ""
 
 # Add a 'Go back to top' item to the navigation menu

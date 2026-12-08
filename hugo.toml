@@ -10,7 +10,7 @@ defaultContentLanguage = "fa"
 theme = "hugo-scroll"
 
 # The browser tab name
-title = "هیران"
+title = "خانه هیران"
 
 # In order to add version information in the page's footer set to true.
 # enableGitInfo = true
@@ -40,10 +40,10 @@ title_guard = false
 # Another "title" :-). This one is used as the site_name on the Hugo's internal
 # opengraph structured data template.
 # See https://ogp.me/ and https://gohugo.io/templates/internal#open-graph.
-title = "هیران"
+title = "خانه هیران"
 
 # The "description" of your website. This is used in the meta data of your generated html.
-description = "بوتیک هتل هیران"
+description = "خانه هیران"
 
 # Show a menu of languages available
 language_menu = false
