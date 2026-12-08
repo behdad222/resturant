@@ -5,7 +5,7 @@ weight: 10
 price: 2040
 type: item
 category_id: pizza
-ingredients_fa: [رشته‌های ماهیچه گوساله, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
+ingredients_fa: [رشته‌های ماهیچه گوساله, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
 ingredients_en: [Shredded Beef Shank, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Alfredo Sauce]
 vegan: false
 over: false

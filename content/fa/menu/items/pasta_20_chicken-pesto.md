@@ -1,6 +1,6 @@
 ---
 name_fa: "فتوچینی چیکن پستو"
-name_en: "Chicken Fettuccine Pesto"
+name_en: "Chicken Pesto Fettuccine"
 weight: 20
 price: 1500
 type: item

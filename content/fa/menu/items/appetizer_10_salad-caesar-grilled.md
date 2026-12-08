@@ -6,7 +6,7 @@ price: 1320
 type: item
 category_id: appetizer
 ingredients_fa: [کاهو پیچ, مرغ گریل, نان کروتان, پنیر پارمسان, گوجه, زیتون, سس سزار]
-ingredients_en: [Romaine Lettuce, Grilled Chicken, Croutons, Parmesan Cheese, Tomatoes, Olives, Caesar Dressing]
+ingredients_en: [Iceberg Lettuce, Grilled Chicken, Croutons, Parmesan Cheese, Tomatoes, Olives, Caesar Dressing]
 vegan: false
 over: false
 ---

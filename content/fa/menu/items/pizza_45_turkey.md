@@ -5,7 +5,7 @@ weight: 45
 price: 1920
 type: item
 category_id: pizza
-ingredients_fa: [بوقلمون طعم‌دار شده, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
+ingredients_fa: [بوقلمون طعم‌دارشده, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
 ingredients_en: [Marinated Turkey, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Alfredo Sauce]
 vegan: false
 over: false

@@ -8,7 +8,7 @@ category_id: service
 ingredients_fa: []
 ingredients_en: []
 description_fa: "بلومبرگ شیشه‌ای"
-description_en: "Hofenberg Glass Bottle"
+description_en: "Blomberg Glass Bottle"
 vegan: false
 over: false
 ---

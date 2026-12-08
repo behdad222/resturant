@@ -1,6 +1,6 @@
 ---
 name_fa: "دژاوو"
-name_en: "Dejavu"
+name_en: "Deja Vu"
 weight: 2
 price: 1750
 type: item

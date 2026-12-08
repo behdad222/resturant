@@ -1,5 +1,5 @@
 ---
-name_fa: "چیز برگر"
+name_fa: "چیزبرگر"
 name_en: "Cheeseburger"
 weight: 35
 price: 1440

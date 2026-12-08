@@ -1,6 +1,6 @@
 ---
 name_fa: "سیب‌زمینی تنوری"
-name_en: "Loaded Baked Potato"
+name_en: "Baked Potato"
 weight: 60
 price: 630
 type: item

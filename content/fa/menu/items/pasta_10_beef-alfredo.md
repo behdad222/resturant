@@ -5,7 +5,7 @@ weight: 10
 price: 1560
 type: item
 category_id: pasta
-ingredients_fa: [راسته گوساله, فتوچینی, قارچ بلانچ شده, خامه, سس مخصوص]
+ingredients_fa: [راسته گوساله, فتوچینی, قارچ بلانچ‌شده, خامه, سس مخصوص]
 ingredients_en: [Beef Sirloin, Fettuccine, Blanched Mushrooms, Cream, Special Sauce]
 description_fa: "فتوچینی تازه و دست‌ساز"
 description_en: "Fresh handmade fettuccine"

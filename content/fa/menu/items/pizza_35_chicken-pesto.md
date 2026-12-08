@@ -5,7 +5,7 @@ weight: 35
 price: 1740
 type: item
 category_id: pizza
-ingredients_fa: [فیله مرغ مزه‌دار شده, قارچ بلانچ شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس پستو]
+ingredients_fa: [فیله مرغ مزه‌دارشده, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس پستو]
 ingredients_en: [Marinated Chicken Fillet, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Pesto Sauce]
 vegan: false
 over: false

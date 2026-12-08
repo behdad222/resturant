@@ -5,7 +5,7 @@ weight: 35
 price: 960
 type: item
 category_id: appetizer
-ingredients_fa: [اسفناج تازه, مرغ, قارچ بلانچ شده]
+ingredients_fa: [اسفناج تازه, مرغ, قارچ بلانچ‌شده]
 ingredients_en: [Fresh Spinach, Chicken, Blanched Mushrooms]
 vegan: false
 over: false

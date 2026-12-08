@@ -1,5 +1,5 @@
 ---
-name_fa: "بیف چیز برگر"
+name_fa: "بیف چیزبرگر"
 name_en: "Beef Cheeseburger"
 weight: 20
 price: 1560
