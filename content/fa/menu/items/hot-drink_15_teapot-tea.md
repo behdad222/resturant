@@ -8,6 +8,6 @@ category_id: hot-drink
 image: items/hot-drink_teapot-tea.webp
 description_fa: "برای دو نفر"
 vegan: false
-over: false
+over: true
 description_en: "Serves two"
 ---
