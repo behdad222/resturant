@@ -2,7 +2,7 @@
 name_fa: "سالاد سزار گریل"
 name_en: "Grilled Chicken Caesar Salad"
 weight: 10
-price: 1320
+price: 1420
 type: item
 category_id: appetizer
 ingredients_fa: [کاهو پیچ, مرغ گریل, نان کروتان, پنیر پارمسان, گوجه, زیتون, سس سزار]
