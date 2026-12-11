@@ -8,5 +8,5 @@ category_id: pizza
 ingredients_fa: [بوقلمون طعم‌دارشده, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
 ingredients_en: [Marinated Turkey, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Alfredo Sauce]
 vegan: false
-over: false
+over: true
 ---

@@ -8,5 +8,5 @@ category_id: pizza
 ingredients_fa: [بیکن, قارچ بلانچ‌شده, پنیر موزارلا, زیتون, سس ریحان ایتالیایی]
 ingredients_en: [Bacon, Blanched Mushrooms, Mozzarella Cheese, Olives, Italian Basil Sauce]
 vegan: false
-over: false
+over: true
 ---

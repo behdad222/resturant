@@ -8,5 +8,5 @@ category_id: pizza
 ingredients_fa: [نان بیس, پنیر موزارلا, سس سیر]
 ingredients_en: [Base Bread, Mozzarella Cheese, Garlic Sauce]
 vegan: true
-over: false
+over: true
 ---
