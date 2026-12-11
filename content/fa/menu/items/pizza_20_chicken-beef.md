@@ -8,5 +8,5 @@ category_id: pizza
 ingredients_fa: [رشته‌های ماهیچه گوساله, فیله مرغ مزه‌دارشده, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس آلفردو]
 ingredients_en: [Shredded Beef Shank, Marinated Chicken Fillet, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Alfredo Sauce]
 vegan: false
-over: true
+over: false
 ---
