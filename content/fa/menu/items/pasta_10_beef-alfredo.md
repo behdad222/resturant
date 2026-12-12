@@ -10,5 +10,5 @@ ingredients_en: [Beef Sirloin, Fettuccine, Blanched Mushrooms, Cream, Special Sa
 description_fa: "فتوچینی تازه و دست‌ساز"
 description_en: "Fresh handmade fettuccine"
 vegan: false
-over: true
+over: false
 ---
