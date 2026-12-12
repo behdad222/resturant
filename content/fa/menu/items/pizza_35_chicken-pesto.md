@@ -8,5 +8,5 @@ category_id: pizza
 ingredients_fa: [فیله مرغ مزه‌دارشده, قارچ بلانچ‌شده, پنیر موزارلا, پاپریکا رنگی, زیتون, سس پستو]
 ingredients_en: [Marinated Chicken Fillet, Blanched Mushrooms, Mozzarella Cheese, Bell Peppers, Olives, Pesto Sauce]
 vegan: false
-over: true
+over: false
 ---
