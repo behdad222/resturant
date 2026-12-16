@@ -81,7 +81,7 @@ jobs:
           printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
 
-          echo "Testing SSH connection..."
+          echo "Testing SSH connection with curve25519..."
 
           ssh -vvv \
             -p "$SERVER_PORT" \
@@ -89,6 +89,7 @@ jobs:
             -o BatchMode=yes \
             -o StrictHostKeyChecking=no \
             -o ConnectTimeout=15 \
+            -o KexAlgorithms=curve25519-sha256 \
             "$SERVER_USER@$SERVER_HOST" \
             'echo "SSH_CONNECTED"; echo "Checking rsync..."; command -v rsync; rsync --version | head -1'
 
