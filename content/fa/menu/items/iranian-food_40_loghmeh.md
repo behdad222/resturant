@@ -8,5 +8,5 @@ category_id: iranian-food
 ingredients_fa: [۲۵۰ گرم گوشت مخلوط گوسفندی و گوساله]
 ingredients_en: [250g Minced Lamb & Beef]
 vegan: false
-over: true
+over: false
 ---

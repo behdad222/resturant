@@ -68,6 +68,9 @@ jobs:
           du -sh public/
           find public/ -maxdepth 1 -type f | head -20
 
+          echo "Total files:"
+          find public/ -type f | wc -l
+
       # 6. Test SSH Connection
       - name: Test SSH Connection
         env:
@@ -83,16 +86,46 @@ jobs:
 
           echo "Testing SSH connection..."
 
-          ssh -vvv \
+          timeout 90s ssh \
             -p "$SERVER_PORT" \
             -i ~/.ssh/deploy_key \
             -o BatchMode=yes \
             -o StrictHostKeyChecking=no \
-            -o ConnectTimeout=15 \
+            -o ConnectTimeout=95 \
+            -o KexAlgorithms=curve25519-sha256 \
+            -o ServerAliveInterval=15 \
+            -o ServerAliveCountMax=3 \
             "$SERVER_USER@$SERVER_HOST" \
             'echo "SSH_CONNECTED"; echo "Checking rsync..."; command -v rsync; rsync --version | head -1'
 
-      # 7. Deploy to Server
+      # 7. Test Rsync Connection (Dry Run)
+      - name: Test Rsync Connection
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SERVER_HOST: ${{ secrets.SERVER_HOST }}
+          SERVER_USER: ${{ secrets.SERVER_USER }}
+          SERVER_PORT: ${{ secrets.SERVER_PORT || '22' }}
+          SERVER_TARGET_DIR: ${{ secrets.SERVER_TARGET_DIR }}
+        run: |
+          mkdir -p ~/.ssh
+
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+
+          echo "Testing rsync dry-run..."
+
+          timeout 90s rsync \
+            -avzn \
+            --delete \
+            --itemize-changes \
+            --stats \
+            -e "ssh -p $SERVER_PORT -i $HOME/.ssh/deploy_key -o BatchMode=yes -o StrictHostKeyChecking=no -o ConnectTimeout=65 -o KexAlgorithms=curve25519-sha256 -o ServerAliveInterval=15 -o ServerAliveCountMax=3" \
+            public/ \
+            "$SERVER_USER@$SERVER_HOST:$SERVER_TARGET_DIR/"
+
+          echo "Rsync test completed successfully!"
+
+      # 8. Deploy to Server
       - name: Deploy to Server via SSH & Rsync
         uses: easingthemes/ssh-deploy@v5.1.0
         with:
@@ -100,9 +133,14 @@ jobs:
           REMOTE_HOST: ${{ secrets.SERVER_HOST }}
           REMOTE_USER: ${{ secrets.SERVER_USER }}
           REMOTE_PORT: ${{ secrets.SERVER_PORT || '22' }}
+
           SOURCE: 'public/'
           TARGET: ${{ secrets.SERVER_TARGET_DIR }}
-          ARGS: '-az --delete'
+
+          ARGS: '-az --delete --info=progress2 --stats --timeout=90'
           EXCLUDE: '/.git*,/node_modules/'
+
+          SSH_CMD_ARGS: '-o StrictHostKeyChecking=no, -o KexAlgorithms=curve25519-sha256, -o ConnectTimeout=65, -o ServerAliveInterval=15, -o ServerAliveCountMax=3'
+
           SCRIPT_AFTER: |
             echo "Deploy completed successfully!"
