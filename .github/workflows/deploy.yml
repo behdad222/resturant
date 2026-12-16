@@ -101,9 +101,14 @@ jobs:
           REMOTE_HOST: ${{ secrets.SERVER_HOST }}
           REMOTE_USER: ${{ secrets.SERVER_USER }}
           REMOTE_PORT: ${{ secrets.SERVER_PORT || '22' }}
+
           SOURCE: 'public/'
           TARGET: ${{ secrets.SERVER_TARGET_DIR }}
+
           ARGS: '-az --delete'
           EXCLUDE: '/.git*,/node_modules/'
+
+          SSH_CMD_ARGS: '-o StrictHostKeyChecking=no, -o KexAlgorithms=curve25519-sha256'
+
           SCRIPT_AFTER: |
             echo "Deploy completed successfully!"
