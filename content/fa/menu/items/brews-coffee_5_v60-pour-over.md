@@ -1,6 +1,5 @@
 ---
-name_fa: "پور اور V60"
-name_en: "V60 Pour Over"
+name_fa: "V60"
 weight: 5
 price: 490
 type: item
