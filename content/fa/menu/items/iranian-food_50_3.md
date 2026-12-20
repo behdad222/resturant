@@ -1,7 +1,7 @@
 ---
 name_fa: "ماهی"
 weight: 50
-price: 3480
+price: 1800
 type: item
 category_id: iranian-food
 ingredients_fa: []
