@@ -1,5 +1,5 @@
 ---
-name_fa: "سالاد اسفنجاج و استیک"
+name_fa: "سالاد اسفناج و استیک"
 weight: 25
 price: 1600
 type: item
