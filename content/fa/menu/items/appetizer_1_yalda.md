@@ -1,7 +1,7 @@
 ---
-name_fa: "پک یلدا"
+name_fa: "سینی مخصوص یلدا"
 weight: 1
-price: 4500
+price: 4700
 type: item
 category_id: appetizer
 ingredients_fa: [انار دون, خرمالو, نارنگی, هندوانه, آجیل, لبو, باسلوق, قیسی, شیرینی]
