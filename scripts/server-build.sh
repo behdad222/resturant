@@ -105,13 +105,20 @@ log "Build succeeded ($FILE_COUNT files, $BUILD_SIZE)."
 # Publish locally (safe for Nginx & Docker bind mounts)
 # ==========================================
 
+# mktemp -d creates dirs with 0700; set web-readable permissions before syncing
+chmod 755 "$TMP_DIR"
+find "$TMP_DIR" -type d -exec chmod 755 {} +
+find "$TMP_DIR" -type f -exec chmod 644 {} +
+
 log "Syncing build to $TARGET_DIR..."
 if command -v rsync >/dev/null 2>&1; then
-    rsync -a --delete "$TMP_DIR/" "$TARGET_DIR/"
+    rsync -a --delete --chmod=Du=rwx,Dg=rx,Do=rx,Fu=rw,Fg=r,Fo=r "$TMP_DIR/" "$TARGET_DIR/"
 else
     # Fallback without rsync: keep directory inode intact
     find "$TARGET_DIR" -mindepth 1 -delete
     cp -a "$TMP_DIR/." "$TARGET_DIR/"
 fi
+
+chmod 755 "$TARGET_DIR"
 
 log "Deployment completed successfully! (commit ${NEW_REV:0:7})"
