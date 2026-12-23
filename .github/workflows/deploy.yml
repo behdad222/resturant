@@ -2,9 +2,10 @@
 name: Build and Deploy to Server
 
 on:
-  push:
-    branches:
-      - main
+  # Temporarily disabled automatic deploy on push
+  # push:
+  #   branches:
+  #     - main
   workflow_dispatch:
 
 concurrency:
