@@ -6,5 +6,5 @@ type: item
 category_id: brews-coffee
 image: items/brews-coffee_v60-pour-over.webp
 vegan: false
-over: true
+over: false
 ---
