@@ -242,3 +242,10 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/hugo,macos,windows,osx,linux,visualstudiocode,intellij+all,sublimetext
+
+### Telegram Bot ###
+telegram-bot/.env
+telegram-bot/.venv/
+telegram-bot/data/
+**/__pycache__/
+*.py[cod]

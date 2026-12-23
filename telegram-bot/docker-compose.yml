@@ -1,0 +1,14 @@
+services:
+  hiran-menu-bot:
+    build: .
+    container_name: hiran-menu-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - REPO_DIR=/app/data/repo
+    volumes:
+      - bot-data:/app/data
+
+volumes:
+  bot-data:
