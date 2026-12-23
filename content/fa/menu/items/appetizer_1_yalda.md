@@ -8,5 +8,5 @@ ingredients_fa: [انار دون, خرمالو, نارنگی, هندوانه, آ
 description_fa: "برای سه نفر"
 special: true
 vegan: false
-over: false
+over: true
 ---
