@@ -6,4 +6,5 @@ price: 480
 type: item
 category_id: shake
 vegan: false
+over: true
 ---
