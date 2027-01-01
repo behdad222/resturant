@@ -7,5 +7,5 @@ type: item
 category_id: brews-coffee
 image: items/brews-coffee_cold-brew.webp
 vegan: false
-over: true
+over: false
 ---
